@@ -1,14 +1,14 @@
 "use client"
 import React, { useState, useEffect } from "react";
-import LoginForm from "./LoginForm";
+import SignupForm from "./SignupForm";
 
-const LoginPage: React.FC = () => { 
+const SignupPage: React.FC = () => { 
 
     return(
         <div className="w-full h-full min-h-screen lg:grid-cols-2 grid grid-cols-1 gap-4">
-            <LoginForm />
+            <SignupForm />
 
-            <div className="w-full h-full border border-blue-500 lg:visible invisible">
+            <div className="w-full h-full lg:visible invisible">
                 <img src="/login_img.jpg" alt="Login Image" className="w-full h-full object-cover"/>
             </div>
         </div>
@@ -16,4 +16,4 @@ const LoginPage: React.FC = () => {
 
 }
 
-export default LoginPage
+export default SignupPage
